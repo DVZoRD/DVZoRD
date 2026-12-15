@@ -7,7 +7,7 @@
 
 - 🌙 Atualmente estudando **Lua**
 
-- 📄 Me siga no linkedin [https://www.linkedin.com/in/davi-crisostomo-a7b57a2bb/](https://www.linkedin.com/in/davi-crisostomo-a7b57a2bb/)
+- 📄 Me siga no [Linkedin](https://www.linkedin.com/in/davi-crisostomo-a7b57a2bb/)
 
 - 🎓Estudo na Catolica **2023-2027**
 
